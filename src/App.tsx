@@ -19,7 +19,6 @@ export default function App() {
           <a href="#certifications" className="hover:text-[#F0C020] transition-colors">Certifications</a>
         </div>
         <div className="flex items-center gap-4">
-          <Button variant="ghost" className="hidden sm:flex">Log In</Button>
           <Button variant="primary" onClick={() => window.location.href='mailto:joshuafronda@email.com'}>Contact</Button>
         </div>
       </nav>
@@ -30,7 +29,7 @@ export default function App() {
         <section className="flex flex-col lg:flex-row border-b-2 md:border-b-4 border-[#121212] lg:min-h-[calc(100vh-88px)]">
           {/* Left Copy */}
           <div className="w-full lg:w-1/2 p-6 sm:p-12 lg:p-24 flex flex-col justify-center border-b-2 md:border-b-4 lg:border-b-0 lg:border-r-4 border-[#121212] bauhaus-bg-pattern-white relative">
-            <h1 className="text-[12vw] sm:text-7xl lg:text-8xl 2xl:text-9xl font-black uppercase tracking-tighter leading-[0.85] mb-8 lg:mb-12">
+            <h1 className="text-[10vw] sm:text-6xl lg:text-7xl 2xl:text-8xl font-black uppercase tracking-tighter leading-[0.85] mb-8 lg:mb-12">
               Joshua<br/>Fronda<br/><span className="text-[#D02020]">Developer.</span>
             </h1>
             <p className="text-xl sm:text-2xl lg:text-3xl font-medium mb-10 max-w-lg leading-snug">
@@ -46,13 +45,22 @@ export default function App() {
             </div>
           </div>
           {/* Right Composition */}
-          <div className="w-full lg:w-1/2 bg-[#1040C0] p-8 lg:p-16 flex items-center justify-center relative overflow-hidden min-h-[50vh] lg:min-h-0 border-[#121212]">
-            {/* Geometric Art */}
-            <div className="relative w-full max-w-[400px] aspect-square flex items-center justify-center">
-              <div className="absolute w-[80%] h-[80%] bg-[#F0C020] rounded-full mix-blend-multiply sm:mix-blend-normal shadow-[8px_8px_0px_0px_black] border-4 border-[#121212] animate-[spin_60s_linear_infinite]" />
-              <div className="absolute w-[70%] h-[70%] bg-[#D02020] rotate-45 shadow-[8px_8px_0px_0px_black] border-4 border-[#121212]" />
-              <div className="absolute bottom-0 left-[10%] w-[60%] h-[60%] bg-[#F0F0F0] mix-blend-screen opacity-90 border-4 border-[#121212] shadow-[8px_8px_0px_0px_black]" />
-              <div className="absolute top-[20%] right-[10%] w-0 h-0 border-l-[60px] lg:border-l-[100px] border-l-transparent border-r-[60px] lg:border-r-[100px] border-r-transparent border-b-[100px] lg:border-b-[160px] border-b-[#121212] drop-shadow-[8px_8px_0px_#F0C020]" />
+          <div className="w-full lg:w-1/2 p-8 lg:p-16 flex items-center justify-center relative overflow-hidden min-h-[50vh] lg:min-h-0 border-[#121212] bg-[#F0F0F0]">
+            <div className="relative w-full max-w-[360px] md:max-w-[440px] aspect-[4/5] group">
+              {/* Offset background shadow box */}
+              <div className="absolute inset-0 bg-[#1040C0] translate-x-4 translate-y-4 md:translate-x-6 md:translate-y-6 border-4 border-[#121212] shadow-[8px_8px_0px_0px_black]" />
+              
+              {/* Profile Image (Placeholder) */}
+              <img 
+                src="https://images.unsplash.com/photo-1543610892-0b1f7e6d8ac1?q=80&w=800&auto=format&fit=crop" 
+                alt="Joshua Fronda"
+                className="relative w-full h-full object-cover border-4 border-[#121212] grayscale group-hover:grayscale-0 transition-all duration-500 z-10 object-center"
+                referrerPolicy="no-referrer"
+              />
+
+              {/* Decorative Geometric Overlay Elements */}
+              <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-[#D02020] rounded-full border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] z-20 group-hover:scale-110 transition-transform" />
+              <div className="absolute -top-6 -right-6 w-16 h-16 bg-[#F0C020] border-4 border-[#121212] rotate-12 z-20 group-hover:-rotate-12 transition-transform" />
             </div>
           </div>
         </section>
@@ -90,31 +98,31 @@ export default function App() {
           <h2 className="text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tight text-center mb-12 sm:mb-20 max-w-4xl leading-[0.9]">Professional<br/>Experience.</h2>
           
           <div className="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-            <Card decoration="square" decorationColor="blue" className="bg-[#1040C0] text-white flex flex-col items-start border-white">
-               <div className="w-16 h-16 bg-white border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 rotate-3">
-                 <Square className="w-8 h-8 text-[#1040C0] fill-current" strokeWidth={3} />
+            <Card decoration="square" decorationColor="blue" className="bg-white text-[#121212] flex flex-col items-start">
+               <div className="w-16 h-16 bg-[#1040C0] border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 rotate-3">
+                 <Square className="w-8 h-8 text-white fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">Freelance</h3>
-               <div className="font-bold uppercase tracking-widest text-[#F0C020] mb-4">2025 – Present</div>
-               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Self-employed developer building functional and impactful digital solutions for various clients.</p>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Freelance</h3>
+               <div className="bg-[#F0F0F0] border-2 border-[#121212] px-3 py-1 font-bold uppercase tracking-widest text-[#121212] mb-6 shadow-[2px_2px_0px_0px_black]">2025 – Present</div>
+               <p className="text-lg font-medium leading-relaxed mb-8">Self-employed developer building functional and impactful digital solutions for various clients.</p>
             </Card>
 
-            <Card decoration="circle" decorationColor="red" className="flex flex-col items-start">
+            <Card decoration="circle" decorationColor="red" className="bg-white text-[#121212] flex flex-col items-start">
                <div className="w-16 h-16 bg-[#D02020] rounded-full border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 -rotate-6">
                  <Circle className="w-8 h-8 text-white fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">IT Instructor</h3>
-               <div className="font-bold uppercase tracking-widest text-[#D02020] mb-4">2025 – Present</div>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">IT Instructor</h3>
+               <div className="bg-[#F0F0F0] border-2 border-[#121212] px-3 py-1 font-bold uppercase tracking-widest text-[#121212] mb-6 shadow-[2px_2px_0px_0px_black]">2025 – Present</div>
                <p className="text-lg font-medium leading-relaxed mb-8">Batangas State University TNEU – Alangilan Campus. Guiding the next generation of constructivists.</p>
             </Card>
 
-            <Card decoration="triangle" decorationColor="yellow" className="bg-[#121212] text-white flex flex-col items-start lg:col-span-1 md:col-span-2">
-               <div className="w-16 h-16 bg-[#F0C020] border-4 border-white shadow-[4px_4px_0px_0px_white] flex items-center justify-center mb-8 rotate-[15deg]">
+            <Card decoration="triangle" decorationColor="yellow" className="bg-white text-[#121212] flex flex-col items-start lg:col-span-1 md:col-span-2">
+               <div className="w-16 h-16 bg-[#F0C020] border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 rotate-[15deg]">
                  <Triangle className="w-8 h-8 text-[#121212] fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">Full Stack Intern</h3>
-               <div className="font-bold uppercase tracking-widest text-[#F0C020] mb-4">Feb — Apr 2025</div>
-               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Batangas State University TNEU – Main Campus. Applied logical structuring to complex systems.</p>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Full Stack Intern</h3>
+               <div className="bg-[#F0F0F0] border-2 border-[#121212] px-3 py-1 font-bold uppercase tracking-widest text-[#121212] mb-6 shadow-[2px_2px_0px_0px_black]">Feb — Apr 2025</div>
+               <p className="text-lg font-medium leading-relaxed mb-8">Batangas State University TNEU – Main Campus. Applied logical structuring to complex systems.</p>
             </Card>
           </div>
         </section>
@@ -176,10 +184,10 @@ export default function App() {
           <h2 className="text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] text-center mb-12 sm:mb-24">Knowledge<br/>Base</h2>
           <div className="w-full max-w-4xl flex flex-col gap-6 md:gap-8">
             <Accordion title="Technical & AI Toolkit" defaultOpen>
-              <strong>Core:</strong> HTML, CSS, JavaScript, TypeScript, Python, PHP<br/>
+              <strong>Core:</strong> HTML, CSS, JavaScript, TypeScript, Python, PHP, C++, Java<br/>
               <strong>Frameworks:</strong> React, Tailwind CSS, Flutter, Vite, Django, WordPress<br/>
-              <strong>Backend & DB:</strong> Nginx, MySQL, PostgreSQL, MongoDB, Firebase<br/>
-              <strong>Tools:</strong> Git, Ubuntu, Windsurf, Cursor, Visual Studio<br/>
+              <strong>Backend & DB:</strong> MySQL, PostgreSQL, MongoDB, Firebase<br/>
+              <strong>Infra & Tools:</strong> Git, Ubuntu, Nginx, Docker, Windsurf, Cursor, Visual Studio<br/>
               <strong>AI Prompts:</strong> Claude, Gemini, GLM, SWE, ChatGPT, Kimi
             </Accordion>
             <Accordion title="Certifications (Tech & Cloud)">
@@ -235,8 +243,8 @@ export default function App() {
               <div className="flex flex-col gap-4">
                 <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">Connect</h4>
                 <a href="mailto:joshuafronda@email.com" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">Email</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">LinkedIn</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/joshuafronda" target="_blank" rel="noopener noreferrer" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">LinkedIn</a>
+                <a href="https://github.com/joshuafronda" target="_blank" rel="noopener noreferrer" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">GitHub</a>
               </div>
             </div>
           </div>
