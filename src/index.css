@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #F0F0F0;
+  color: #121212;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bauhaus-bg-pattern {
+  background-image: radial-gradient(rgba(18, 18, 18, 0.2) 2px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+.bauhaus-bg-pattern-white {
+  background-image: radial-gradient(rgba(240, 240, 240, 0.3) 2px, transparent 2px);
+  background-size: 20px 20px;
+}
