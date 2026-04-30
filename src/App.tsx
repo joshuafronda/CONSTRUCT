@@ -3,6 +3,7 @@ import { Button } from './components/ui/Button';
 import { Card } from './components/ui/Card';
 import { Accordion } from './components/ui/Accordion';
 import { GeometricLogo } from './components/GeometricLogo';
+import me from './components/img/me.jpeg';
 
 export default function App() {
   return (
@@ -10,10 +11,10 @@ export default function App() {
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 bg-[#F0F0F0] border-b-2 md:border-b-4 border-[#121212] h-[72px] md:h-[88px] flex items-center justify-between px-4 md:px-8">
         <div className="flex items-center gap-4">
-          <GeometricLogo />
-          <span className="font-black uppercase text-xl md:text-2xl tracking-tighter hidden sm:block">Construct.</span>
+         <span className="font-black uppercase text-xl md:text-2xl tracking-tighter hidden sm:block">Jf</span>
         </div>
         <div className="hidden lg:flex items-center gap-8 font-bold uppercase tracking-wider text-sm">
+          <a href="#services" className="hover:text-[#1040C0] transition-colors">Services</a>
           <a href="#experience" className="hover:text-[#D02020] transition-colors">Experience</a>
           <a href="#projects" className="hover:text-[#1040C0] transition-colors">Projects</a>
           <a href="#certifications" className="hover:text-[#F0C020] transition-colors">Certifications</a>
@@ -52,7 +53,7 @@ export default function App() {
               
               {/* Profile Image (Placeholder) */}
               <img 
-                src="https://images.unsplash.com/photo-1543610892-0b1f7e6d8ac1?q=80&w=800&auto=format&fit=crop" 
+                src={me} 
                 alt="Joshua Fronda"
                 className="relative w-full h-full object-cover border-4 border-[#121212] grayscale group-hover:grayscale-0 transition-all duration-500 z-10 object-center"
                 referrerPolicy="no-referrer"
@@ -90,6 +91,30 @@ export default function App() {
             <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">2nd</div>
             <div className="text-lg font-bold uppercase tracking-widest">Huawei ICT Prize</div>
             <div className="absolute top-4 right-4 w-4 h-4 border-2 border-[#121212] bg-[#D02020] rounded-full" />
+          </div>
+        </section>
+
+        {/* Section: Services */}
+        <section id="services" className="border-b-2 md:border-b-4 border-[#121212] flex flex-col items-center bg-[#1040C0] text-white">
+          <div className="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 divide-y-2 md:divide-y-0 md:divide-x-4 divide-[#121212]">
+            {/* Service 1: Dev */}
+            <div className="p-8 sm:p-12 lg:p-16 flex flex-col justify-center relative group">
+              <div className="w-20 h-20 bg-[#F0C020] border-4 border-[#121212] shadow-[6px_6px_0px_0px_black] flex items-center justify-center mb-8 rotate-6 group-hover:rotate-0 transition-transform">
+                <Square className="w-10 h-10 text-[#121212] fill-current" strokeWidth={3} />
+              </div>
+              <h3 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tighter mb-4">Developer</h3>
+              <div className="bg-[#121212] border-2 border-[#F0C020] px-3 py-1 font-bold uppercase tracking-widest text-[#F0C020] mb-6 inline-block self-start shadow-[2px_2px_0px_0px_#F0C020]">Service</div>
+              <p className="text-lg sm:text-xl font-medium leading-relaxed max-w-md">Full-stack web and mobile development — from responsive frontends to robust backends. Building functional, impactful digital solutions that perform.</p>
+            </div>
+            {/* Service 2: AI Prompt Engineer */}
+            <div className="p-8 sm:p-12 lg:p-16 flex flex-col justify-center relative group">
+              <div className="w-20 h-20 bg-[#D02020] rounded-full border-4 border-[#121212] shadow-[6px_6px_0px_0px_black] flex items-center justify-center mb-8 -rotate-6 group-hover:rotate-0 transition-transform">
+                <Circle className="w-10 h-10 text-white fill-current" strokeWidth={3} />
+              </div>
+              <h3 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tighter mb-4">AI Prompt<br/>Engineer</h3>
+              <div className="bg-[#121212] border-2 border-[#D02020] px-3 py-1 font-bold uppercase tracking-widest text-[#D02020] mb-6 inline-block self-start shadow-[2px_2px_0px_0px_#D02020]">Service</div>
+              <p className="text-lg sm:text-xl font-medium leading-relaxed max-w-md">Crafting precise prompts and AI-accelerated workflows using Claude, Gemini, ChatGPT, and more. Turning AI into a competitive advantage.</p>
+            </div>
           </div>
         </section>
 
@@ -214,7 +239,7 @@ export default function App() {
         <section className="bg-[#F0C020] border-b-2 md:border-b-4 border-[#121212] py-32 sm:py-48 px-6 text-center flex flex-col items-center relative overflow-hidden">
           <h2 className="text-[12vw] sm:text-8xl md:text-9xl font-black uppercase tracking-tighter mb-12 relative z-10 leading-[0.9]">Start<br/>Building</h2>
           <Button variant="primary" shape="pill" className="text-xl sm:text-3xl px-12 sm:px-16 py-6 sm:py-8 relative z-10 shadow-[8px_8px_0px_0px_black] active:shadow-none active:translate-x-[4px] active:translate-y-[4px]" onClick={() => window.location.href='mailto:joshuafronda@email.com'}>
-            Hire Me
+            APPLY NOW
           </Button>
           
           {/* Abstract background shapes */}
@@ -228,14 +253,10 @@ export default function App() {
         {/* Footer */}
         <footer className="bg-[#121212] text-white p-8 sm:p-12 lg:p-24 flex flex-col items-center border-[#121212]">
           <div className="w-full max-w-7xl flex flex-col lg:flex-row justify-between items-center lg:items-end gap-12 border-b-4 border-gray-800 pb-12 mb-12">
-            <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
-              <GeometricLogo className="mb-6 scale-150 transform origin-center lg:origin-left" />
-              <div className="text-4xl font-black uppercase tracking-tighter">Joshua Fronda</div>
-              <div className="text-gray-400 font-bold tracking-widest uppercase mt-2">© {new Date().getFullYear()} Modernist Web</div>
-            </div>
             <div className="flex flex-col sm:flex-row gap-8 sm:gap-16 text-center sm:text-left">
               <div className="flex flex-col gap-4">
                 <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">Navigation</h4>
+                <a href="#services" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Services</a>
                 <a href="#experience" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Experience</a>
                 <a href="#projects" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Projects</a>
                 <a href="#certifications" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Certifications</a>
@@ -247,9 +268,6 @@ export default function App() {
                 <a href="https://github.com/joshuafronda" target="_blank" rel="noopener noreferrer" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">GitHub</a>
               </div>
             </div>
-          </div>
-          <div className="w-full max-w-7xl text-center text-gray-600 font-bold uppercase tracking-widest text-xs lg:text-sm">
-            Designed with absolute geometric precision. Form follows function.
           </div>
         </footer>
       </main>
