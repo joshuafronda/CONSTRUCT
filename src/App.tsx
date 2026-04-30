@@ -14,13 +14,13 @@ export default function App() {
           <span className="font-black uppercase text-xl md:text-2xl tracking-tighter hidden sm:block">Construct.</span>
         </div>
         <div className="hidden lg:flex items-center gap-8 font-bold uppercase tracking-wider text-sm">
-          <a href="#" className="hover:text-[#D02020] transition-colors">Manifesto</a>
-          <a href="#" className="hover:text-[#1040C0] transition-colors">Geometry</a>
-          <a href="#" className="hover:text-[#F0C020] transition-colors">System</a>
+          <a href="#experience" className="hover:text-[#D02020] transition-colors">Experience</a>
+          <a href="#projects" className="hover:text-[#1040C0] transition-colors">Projects</a>
+          <a href="#certifications" className="hover:text-[#F0C020] transition-colors">Certifications</a>
         </div>
         <div className="flex items-center gap-4">
           <Button variant="ghost" className="hidden sm:flex">Log In</Button>
-          <Button variant="primary">Start</Button>
+          <Button variant="primary" onClick={() => window.location.href='mailto:joshuafronda@email.com'}>Contact</Button>
         </div>
       </nav>
 
@@ -31,17 +31,17 @@ export default function App() {
           {/* Left Copy */}
           <div className="w-full lg:w-1/2 p-6 sm:p-12 lg:p-24 flex flex-col justify-center border-b-2 md:border-b-4 lg:border-b-0 lg:border-r-4 border-[#121212] bauhaus-bg-pattern-white relative">
             <h1 className="text-[12vw] sm:text-7xl lg:text-8xl 2xl:text-9xl font-black uppercase tracking-tighter leading-[0.85] mb-8 lg:mb-12">
-              Form<br/>Follows<br/><span className="text-[#D02020]">Function.</span>
+              Joshua<br/>Fronda<br/><span className="text-[#D02020]">Developer.</span>
             </h1>
             <p className="text-xl sm:text-2xl lg:text-3xl font-medium mb-10 max-w-lg leading-snug">
-              Constructivist architecture for your digital presence. No gradients, no fluff, just pure geometry.
+              A dedicated professional with experience in web and mobile development, and an AI Prompt Engineer accelerating workflows.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 z-10 w-full sm:w-auto">
-              <Button variant="primary" className="text-lg w-full sm:w-auto">
-                Discover <ArrowRight className="ml-2 w-6 h-6" strokeWidth={3} />
+              <Button variant="primary" className="text-lg w-full sm:w-auto" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
+                View Work <ArrowRight className="ml-2 w-6 h-6" strokeWidth={3} />
               </Button>
-              <Button variant="outline" className="text-lg w-full sm:w-auto">
-                Read Manifesto
+              <Button variant="outline" className="text-lg w-full sm:w-auto" onClick={() => window.location.href='mailto:joshuafronda@email.com'}>
+                Email Me
               </Button>
             </div>
           </div>
@@ -61,83 +61,86 @@ export default function App() {
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y-2 lg:divide-y-0 sm:divide-x-2 md:divide-x-4 md:divide-y-4 lg:divide-x-4 divide-[#121212] border-b-2 md:border-b-4 border-[#121212] bg-[#F0C020] overflow-hidden">
           {/* Stat 1 */}
           <div className="p-8 lg:p-12 flex flex-col items-center justify-center text-center relative group">
-            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">10x</div>
-            <div className="text-lg font-bold uppercase tracking-widest">Faster Builds</div>
+            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">PH</div>
+            <div className="text-lg font-bold uppercase tracking-widest">Batangas Based</div>
             <div className="absolute top-4 right-4 w-4 h-4 rounded-full border-2 border-[#121212] bg-[#D02020]" />
           </div>
           {/* Stat 2 */}
           <div className="p-8 lg:p-12 flex flex-col items-center justify-center text-center relative group">
-            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">99%</div>
-            <div className="text-lg font-bold uppercase tracking-widest">Efficiency</div>
+            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">5+</div>
+            <div className="text-lg font-bold uppercase tracking-widest">Major Projects</div>
             <div className="absolute top-4 right-4 w-4 h-4 border-2 border-[#121212] bg-[#1040C0]" />
           </div>
           {/* Stat 3 */}
           <div className="p-8 lg:p-12 flex flex-col items-center justify-center text-center relative group">
-            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">∞</div>
-            <div className="text-lg font-bold uppercase tracking-widest">Possibility</div>
+            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">10+</div>
+            <div className="text-lg font-bold uppercase tracking-widest">Certifications</div>
             <div className="absolute top-4 right-4 w-0 h-0 border-l-[8px] border-r-[8px] border-b-[14px] border-l-transparent border-r-transparent border-b-[#F0F0F0] drop-shadow-[0_2px_0_#121212]" />
           </div>
           {/* Stat 4 */}
           <div className="p-8 lg:p-12 flex flex-col items-center justify-center text-center relative group">
-            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">3</div>
-            <div className="text-lg font-bold uppercase tracking-widest">Core Shapes</div>
+            <div className="text-5xl lg:text-7xl font-black uppercase tracking-tighter mb-2 group-hover:scale-110 transition-transform">2nd</div>
+            <div className="text-lg font-bold uppercase tracking-widest">Huawei ICT Prize</div>
             <div className="absolute top-4 right-4 w-4 h-4 border-2 border-[#121212] bg-[#D02020] rounded-full" />
           </div>
         </section>
 
-        {/* Section 3: Features */}
-        <section className="py-16 px-4 md:py-24 md:px-8 border-b-2 md:border-b-4 border-[#121212] flex flex-col items-center bauhaus-bg-pattern">
-          <h2 className="text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tight text-center mb-12 sm:mb-20 max-w-4xl leading-[0.9]">Solid Geometry.<br/>Fluid Experience.</h2>
+        {/* Section 3: Experience */}
+        <section id="experience" className="py-16 px-4 md:py-24 md:px-8 border-b-2 md:border-b-4 border-[#121212] flex flex-col items-center bauhaus-bg-pattern">
+          <h2 className="text-4xl sm:text-6xl lg:text-7xl font-black uppercase tracking-tight text-center mb-12 sm:mb-20 max-w-4xl leading-[0.9]">Professional<br/>Experience.</h2>
           
           <div className="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
             <Card decoration="square" decorationColor="blue" className="bg-[#1040C0] text-white flex flex-col items-start border-white">
                <div className="w-16 h-16 bg-white border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 rotate-3">
                  <Square className="w-8 h-8 text-[#1040C0] fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Grid Logic</h3>
-               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Abandon arbitrary layouts. Anchor your brand to mathematical precision using modular constructivist grids.</p>
-               <Button variant="outline" className="mt-auto self-start bg-[#F0C020] border-[#121212] shadow-[4px_4px_0px_0px_black]">Explore Grid</Button>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">Freelance</h3>
+               <div className="font-bold uppercase tracking-widest text-[#F0C020] mb-4">2025 – Present</div>
+               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Self-employed developer building functional and impactful digital solutions for various clients.</p>
             </Card>
 
             <Card decoration="circle" decorationColor="red" className="flex flex-col items-start">
                <div className="w-16 h-16 bg-[#D02020] rounded-full border-4 border-[#121212] shadow-[4px_4px_0px_0px_black] flex items-center justify-center mb-8 -rotate-6">
                  <Circle className="w-8 h-8 text-white fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Fluid Forms</h3>
-               <p className="text-lg font-medium leading-relaxed mb-8">Circular motifs provide dynamic momentum, contrasting the stark rigidity of the underlying architectural grid.</p>
-               <Button variant="ghost" className="mt-auto self-start border-b-4 border-[#121212] pb-1 px-0 hover:bg-transparent hover:text-[#D02020] transition-colors rounded-none shadow-none">See Examples <ArrowRight className="ml-2 w-5 h-5"/></Button>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">IT Instructor</h3>
+               <div className="font-bold uppercase tracking-widest text-[#D02020] mb-4">2025 – Present</div>
+               <p className="text-lg font-medium leading-relaxed mb-8">Batangas State University TNEU – Alangilan Campus. Guiding the next generation of constructivists.</p>
             </Card>
 
             <Card decoration="triangle" decorationColor="yellow" className="bg-[#121212] text-white flex flex-col items-start lg:col-span-1 md:col-span-2">
                <div className="w-16 h-16 bg-[#F0C020] border-4 border-white shadow-[4px_4px_0px_0px_white] flex items-center justify-center mb-8 rotate-[15deg]">
                  <Triangle className="w-8 h-8 text-[#121212] fill-current" strokeWidth={3} />
                </div>
-               <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Sharp Hierarchy</h3>
-               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Direct user flow unapologetically with stark contrast, unapologetic sizing, and zero ambiguity regarding interactions.</p>
-               {/* Custom inverted outline button since card is black */}
-               <Button variant="outline" className="mt-auto self-start border-white shadow-[4px_4px_0px_0px_white]">Analyze Pattern</Button>
+               <h3 className="text-3xl font-black uppercase tracking-tighter mb-2">Full Stack Intern</h3>
+               <div className="font-bold uppercase tracking-widest text-[#F0C020] mb-4">Feb — Apr 2025</div>
+               <p className="text-lg font-medium opacity-90 leading-relaxed mb-8">Batangas State University TNEU – Main Campus. Applied logical structuring to complex systems.</p>
             </Card>
           </div>
         </section>
 
-        {/* Section 4: Benefits / "How it Works" */}
-        <section className="bg-[#D02020] border-b-2 md:border-b-4 border-[#121212] py-20 px-6 sm:py-32 sm:px-12 flex justify-center text-white relative overflow-hidden">
+        {/* Section 4: Projects / Spotlight */}
+        <section id="projects" className="bg-[#D02020] border-b-2 md:border-b-4 border-[#121212] py-20 px-6 sm:py-32 sm:px-12 flex justify-center text-white relative overflow-hidden">
           <div className="w-full max-w-7xl flex flex-col lg:flex-row gap-16 lg:gap-24 items-center z-10">
             {/* Left Content */}
             <div className="w-full lg:w-1/2 flex flex-col justify-center">
-              <h2 className="text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-8">Break<br/>The Mold.</h2>
+              <h2 className="text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-8">Digital<br/>Constructs.</h2>
               <ul className="space-y-6 md:space-y-8">
                 {[
-                  "Maximize functional honesty",
-                  "Eliminate decorative gradients",
-                  "Commit to absolute starkness",
-                  "Enforce primary color focus"
+                  { title: "EASYtizen", role: "Web & Mobile App", link: "https://fir-config-6ca5c.web.app/" },
+                  { title: "Muni-Manage", role: "Web Development", link: "https://muni-manage.vercel.app/" },
+                  { title: "CareConnect + Pay", role: "Web Development", link: "https://careconnect-iota.vercel.app/" },
+                  { title: "Sentinel Flow", role: "Web Development", link: "https://sentinel-flow.vercel.app/" },
+                  { title: "Project Go", role: "Web Development", link: "#" }
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-center gap-4 text-xl md:text-2xl font-bold uppercase tracking-wide">
                     <div className="flex-shrink-0 w-12 h-12 bg-[#F0C020] border-4 border-[#121212] rounded-full shadow-[4px_4px_0px_0px_black] flex items-center justify-center">
                       <Check className="w-6 h-6 text-[#121212]" strokeWidth={4} />
                     </div>
-                    {item}
+                    <div>
+                      {item.link !== "#" ? <a href={item.link} target="_blank" rel="noopener noreferrer" className="hover:underline">{item.title}</a> : <span>{item.title}</span>}
+                      <div className="text-sm tracking-widest text-[#121212] font-black">{item.role}</div>
+                    </div>
                   </li>
                 ))}
               </ul>
@@ -147,15 +150,17 @@ export default function App() {
             <div className="w-full lg:w-1/2 flex items-center justify-center relative">
                <div className="bg-white p-8 md:p-12 border-4 border-[#121212] shadow-[12px_12px_0px_0px_black] md:shadow-[24px_24px_0px_0px_black] text-[#121212] max-w-lg w-full transform md:rotate-3 md:hover:rotate-0 transition-transform duration-300 relative group">
                   <Quote className="w-16 h-16 md:w-24 md:h-24 text-[#D02020] absolute -top-8 -left-8 md:-top-12 md:-left-12 opacity-80 group-hover:scale-110 transition-transform" />
-                  <p className="text-xl md:text-3xl font-black uppercase tracking-tighter leading-tight mb-8">"An object is defined by its nature. In order to design it to function well, one must first explore its nature."</p>
+                  <div className="text-xl md:text-3xl font-black uppercase tracking-tighter leading-tight mb-8">
+                     Huawei ICT Competition 2025–2026<br/>
+                     <span className="text-[#D02020]">2nd Place</span> (Innovation Track)
+                  </div>
                   <div className="flex items-center gap-4 border-t-4 border-[#121212] pt-6">
                     <div className="w-16 h-16 rounded-full bg-[#1040C0] border-4 border-[#121212] flex items-center justify-center overflow-hidden grayscale group-hover:grayscale-0 transition-all">
-                       {/* Abstract Avatar */}
-                       <div className="w-8 h-8 rounded-full bg-[#F0C020] -mt-2 -ml-2" />
+                       <Triangle className="w-8 h-8 text-[#F0C020] fill-current" strokeWidth={2} />
                     </div>
                     <div>
-                      <div className="font-bold uppercase tracking-wider text-xl">Walter G.</div>
-                      <div className="font-medium text-gray-500 text-sm tracking-widest uppercase">Director</div>
+                      <div className="font-bold uppercase tracking-wider text-xl">NEXT CS</div>
+                      <div className="font-medium text-gray-500 text-sm tracking-widest uppercase">Team Member</div>
                     </div>
                   </div>
                </div>
@@ -166,18 +171,33 @@ export default function App() {
           <div className="absolute bottom-[-10%] left-[-5%] w-[300px] h-[300px] rounded-full bg-[#F0C020] opacity-30 z-0 pointer-events-none" />
         </section>
 
-        {/* Section 5: FAQ */}
-        <section className="py-20 px-4 md:py-32 md:px-8 border-b-2 md:border-b-4 border-[#121212] flex flex-col items-center bg-[#F0F0F0]">
-          <h2 className="text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] text-center mb-12 sm:mb-24">Frequently<br/>Asked Questions</h2>
+        {/* Section 5: Certifications and Skills */}
+        <section id="certifications" className="py-20 px-4 md:py-32 md:px-8 border-b-2 md:border-b-4 border-[#121212] flex flex-col items-center bg-[#F0F0F0]">
+          <h2 className="text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] text-center mb-12 sm:mb-24">Knowledge<br/>Base</h2>
           <div className="w-full max-w-4xl flex flex-col gap-6 md:gap-8">
-            <Accordion title="Why is everything uppercase and bold?" defaultOpen>
-              Typography in Constructivism isn't meant to simply impart information—it acts as graphical architecture. Strong structure, limited weights, high legibility, and unquestionable hierarchy lead to a more solid layout.
+            <Accordion title="Technical & AI Toolkit" defaultOpen>
+              <strong>Core:</strong> HTML, CSS, JavaScript, TypeScript, Python, PHP<br/>
+              <strong>Frameworks:</strong> React, Tailwind CSS, Flutter, Vite, Django, WordPress<br/>
+              <strong>Backend & DB:</strong> Nginx, MySQL, PostgreSQL, MongoDB, Firebase<br/>
+              <strong>Tools:</strong> Git, Ubuntu, Windsurf, Cursor, Visual Studio<br/>
+              <strong>AI Prompts:</strong> Claude, Gemini, GLM, SWE, ChatGPT, Kimi
             </Accordion>
-            <Accordion title="Does form really follow function?">
-              Yes. Ornaments without utility are visual noise. Using thick black borders immediately signals boundaries. High-contrast colors immediately signal priority and actions. The form is directly informing the user of the function.
+            <Accordion title="Certifications (Tech & Cloud)">
+              • Cybersecurity — ADB (Dec 2025)<br/>
+              • Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Dec 2025)<br/>
+              • Introduction to Data Science — Cisco (Nov 2025)<br/>
+              • AWS Academy Cloud Architecting (May 2025)<br/>
+              • AWS Academy Cloud Foundations (Apr 2025)
             </Accordion>
-            <Accordion title="Are gradients ever acceptable?">
-              Never. Only solid blocks of flat, primary colors. Complexity hides flaw. Flat color demands perfect proportion and geometry to look acceptable. We accept nothing less than mathematical precision.
+            <Accordion title="Leadership & Speaker Events">
+              <strong>TRICK OR TECH: The AI Dilemma</strong><br/>
+              Resource Speaker • CICS Mabini – Batangas State University TNEU<br/><br/>
+              <strong>DEVCON Philippines</strong><br/>
+              Tech Nexus 2024: Empowering Campus Innovators<br/><br/>
+              <strong>Pilipinas Shell Foundation, Inc.</strong><br/>
+              Science and Technology Education Program (Aug 2025)<br/>
+              The Milestone Awardee (Aug 2025)<br/>
+              Leadership Enhancement and Attitude Development (Jun 2025)
             </Accordion>
           </div>
         </section>
@@ -185,8 +205,8 @@ export default function App() {
         {/* Section 6: Final CTA */}
         <section className="bg-[#F0C020] border-b-2 md:border-b-4 border-[#121212] py-32 sm:py-48 px-6 text-center flex flex-col items-center relative overflow-hidden">
           <h2 className="text-[12vw] sm:text-8xl md:text-9xl font-black uppercase tracking-tighter mb-12 relative z-10 leading-[0.9]">Start<br/>Building</h2>
-          <Button variant="primary" shape="pill" className="text-xl sm:text-3xl px-12 sm:px-16 py-6 sm:py-8 relative z-10 shadow-[8px_8px_0px_0px_black] active:shadow-none active:translate-x-[4px] active:translate-y-[4px]">
-            Join The Movement
+          <Button variant="primary" shape="pill" className="text-xl sm:text-3xl px-12 sm:px-16 py-6 sm:py-8 relative z-10 shadow-[8px_8px_0px_0px_black] active:shadow-none active:translate-x-[4px] active:translate-y-[4px]" onClick={() => window.location.href='mailto:joshuafronda@email.com'}>
+            Hire Me
           </Button>
           
           {/* Abstract background shapes */}
@@ -202,21 +222,21 @@ export default function App() {
           <div className="w-full max-w-7xl flex flex-col lg:flex-row justify-between items-center lg:items-end gap-12 border-b-4 border-gray-800 pb-12 mb-12">
             <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
               <GeometricLogo className="mb-6 scale-150 transform origin-center lg:origin-left" />
-              <div className="text-4xl font-black uppercase tracking-tighter">Construct</div>
+              <div className="text-4xl font-black uppercase tracking-tighter">Joshua Fronda</div>
               <div className="text-gray-400 font-bold tracking-widest uppercase mt-2">© {new Date().getFullYear()} Modernist Web</div>
             </div>
             <div className="flex flex-col sm:flex-row gap-8 sm:gap-16 text-center sm:text-left">
               <div className="flex flex-col gap-4">
-                <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">System</h4>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Manifesto</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Core Geometry</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Color Theory</a>
+                <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">Navigation</h4>
+                <a href="#experience" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Experience</a>
+                <a href="#projects" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Projects</a>
+                <a href="#certifications" className="font-bold uppercase tracking-wider hover:text-[#F0C020] transition-colors">Certifications</a>
               </div>
               <div className="flex flex-col gap-4">
-                <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">Legal</h4>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">Privacy</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">Terms</a>
-                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">Contact</a>
+                <h4 className="font-bold text-gray-500 uppercase tracking-widest text-sm">Connect</h4>
+                <a href="mailto:joshuafronda@email.com" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">Email</a>
+                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">LinkedIn</a>
+                <a href="#" className="font-bold uppercase tracking-wider hover:text-[#D02020] transition-colors">GitHub</a>
               </div>
             </div>
           </div>
